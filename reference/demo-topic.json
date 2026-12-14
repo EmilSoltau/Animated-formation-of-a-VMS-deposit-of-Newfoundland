@@ -1,0 +1,870 @@
+{
+  "id": "demo",
+  "title": "Demo block",
+  "oneLine": "A test topic that uses every 3D part.",
+  "summary": "Used by the dev page, build tests and browser checks. It is not a real topic.",
+  "durationSec": 60,
+  "block": {
+    "width": 12,
+    "depth": 8,
+    "height": 5,
+    "seaLevelY": 1.6
+  },
+  "scene": [
+    {
+      "part": "seaFloor",
+      "id": "floor",
+      "params": {
+        "roughness": 0.12
+      },
+      "visible": [
+        0,
+        0.47
+      ]
+    },
+    {
+      "part": "layerBlock",
+      "id": "rock",
+      "zone": "host",
+      "params": {
+        "layers": [
+          {
+            "id": "sed",
+            "name": "Sediment cover",
+            "thickness": 0.5,
+            "colour": "#8f846e",
+            "texture": "sediment"
+          },
+          {
+            "id": "pillows",
+            "name": "Pillow basalt",
+            "thickness": 1.3,
+            "colour": "#4d5a4a",
+            "texture": "pillow"
+          },
+          {
+            "id": "felsic",
+            "name": "Felsic volcanic rocks",
+            "thickness": 1.2,
+            "colour": "#c4ad82",
+            "texture": "tuff"
+          },
+          {
+            "id": "flows",
+            "name": "Massive basalt flows",
+            "thickness": 2.0,
+            "colour": "#5c665f",
+            "texture": "massive"
+          }
+        ]
+      }
+    },
+    {
+      "part": "cutFace",
+      "id": "faces",
+      "params": {
+        "block": "rock",
+        "faces": [
+          "front",
+          "right"
+        ]
+      }
+    },
+    {
+      "part": "heatSource",
+      "id": "heat",
+      "params": {
+        "center": [
+          -1.5,
+          -4.6,
+          2.6
+        ],
+        "radius": 2.4,
+        "glow": [
+          0.05,
+          0.25
+        ]
+      },
+      "visible": [
+        0,
+        0.47
+      ]
+    },
+    {
+      "part": "fault",
+      "id": "fault",
+      "zone": "feeder",
+      "sign": "sg1",
+      "params": {
+        "a": [
+          2.6,
+          0,
+          5
+        ],
+        "b": [
+          1.8,
+          0,
+          -5
+        ],
+        "depth": 5,
+        "offset": 0.45,
+        "offsetWindow": [
+          0.36,
+          0.45
+        ]
+      }
+    },
+    {
+      "part": "fluidFlow",
+      "id": "flow",
+      "visible": [
+        0.08,
+        0.45
+      ],
+      "params": {
+        "paths": [
+          [
+            [
+              -5.3,
+              -0.05,
+              4.06
+            ],
+            [
+              -5.1,
+              -1.6,
+              4.06
+            ],
+            [
+              -4.6,
+              -2.9,
+              4.06
+            ],
+            [
+              -3.4,
+              -3.55,
+              4.06
+            ],
+            [
+              -2.0,
+              -3.3,
+              4.06
+            ],
+            [
+              -1.3,
+              -2.4,
+              4.06
+            ],
+            [
+              -0.95,
+              -1.2,
+              4.06
+            ],
+            [
+              -0.8,
+              -0.05,
+              4.06
+            ]
+          ],
+          [
+            [
+              4.9,
+              -0.05,
+              4.06
+            ],
+            [
+              4.7,
+              -1.8,
+              4.06
+            ],
+            [
+              3.9,
+              -3.1,
+              4.06
+            ],
+            [
+              2.2,
+              -3.6,
+              4.06
+            ],
+            [
+              0.6,
+              -3.2,
+              4.06
+            ],
+            [
+              -0.3,
+              -2.3,
+              4.06
+            ],
+            [
+              -0.7,
+              -1.1,
+              4.06
+            ],
+            [
+              -0.75,
+              -0.05,
+              4.06
+            ]
+          ],
+          [
+            [
+              -3.2,
+              -0.05,
+              4.06
+            ],
+            [
+              -3.0,
+              -1.3,
+              4.06
+            ],
+            [
+              -2.3,
+              -2.2,
+              4.06
+            ],
+            [
+              -1.4,
+              -1.9,
+              4.06
+            ],
+            [
+              -0.9,
+              -0.9,
+              4.06
+            ],
+            [
+              -0.85,
+              -0.05,
+              4.06
+            ]
+          ]
+        ],
+        "count": 540,
+        "speed": 3,
+        "hot": "#ff5a1f",
+        "cold": "#3a7bd5"
+      }
+    },
+    {
+      "part": "pipe",
+      "id": "stockwork",
+      "zone": "feeder",
+      "params": {
+        "top": [
+          -0.8,
+          0,
+          3.85
+        ],
+        "bottom": [
+          -0.9,
+          -3.1,
+          3.95
+        ],
+        "radius": 1.3,
+        "veins": 140,
+        "colour": "#c9a43a"
+      }
+    },
+    {
+      "part": "bodyShell",
+      "id": "mound",
+      "params": {
+        "shape": "mound",
+        "center": [
+          -0.8,
+          -0.02,
+          3.85
+        ],
+        "size": [
+          3.0,
+          0.6,
+          2.4
+        ],
+        "shells": [
+          {
+            "zone": "cap",
+            "scale": 1,
+            "colour": "#ddd6c6"
+          },
+          {
+            "zone": "znpb",
+            "scale": 0.78,
+            "colour": "#6b5845"
+          },
+          {
+            "zone": "cucore",
+            "scale": 0.5,
+            "colour": "#c9a227"
+          }
+        ]
+      }
+    },
+    {
+      "part": "vent",
+      "id": "smokers",
+      "zone": "cap",
+      "visible": [
+        0.3,
+        0.47
+      ],
+      "params": {
+        "position": [
+          -0.8,
+          0.5,
+          3.45
+        ],
+        "chimneys": 4,
+        "height": 0.35,
+        "plume": "black",
+        "collapse": [
+          0.42,
+          0.47
+        ]
+      }
+    },
+    {
+      "part": "vent",
+      "id": "white-smokers",
+      "zone": "cap",
+      "visible": [
+        0.33,
+        0.47
+      ],
+      "params": {
+        "position": [
+          0.1,
+          0.22,
+          3.1
+        ],
+        "chimneys": 2,
+        "height": 0.22,
+        "plume": "white"
+      }
+    },
+    {
+      "part": "seaSurface",
+      "id": "sea",
+      "params": {
+        "opacity": 0.35
+      },
+      "visible": [
+        0,
+        0.47
+      ]
+    },
+    {
+      "part": "ice",
+      "id": "ice-sheet",
+      "visible": [
+        0.74,
+        0.86
+      ],
+      "params": {
+        "thickness": 1.2,
+        "direction": [
+          0.35,
+          -1
+        ],
+        "window": [
+          0.74,
+          0.86
+        ]
+      }
+    },
+    {
+      "part": "tillTrain",
+      "id": "till",
+      "visible": [
+        0.8,
+        1
+      ],
+      "params": {
+        "source": [
+          0.45,
+          3.4
+        ],
+        "direction": [
+          0.35,
+          -1
+        ],
+        "length": 6,
+        "spread": 1.4,
+        "boulders": 140,
+        "iceArrow": true
+      },
+      "sign": "sg-till"
+    },
+    {
+      "part": "gossan",
+      "id": "gossan",
+      "visible": [
+        0.86,
+        1
+      ],
+      "sign": "sg-gossan",
+      "label": {
+        "text": "Gossan",
+        "at": [
+          0.45,
+          0.5,
+          3.45
+        ],
+        "visible": [
+          0.9,
+          1
+        ]
+      },
+      "params": {
+        "center": [
+          0.45,
+          3.45
+        ],
+        "radius": 0.85,
+        "colour": "#9a4a22"
+      }
+    },
+    {
+      "part": "surveyOverlay",
+      "id": "em",
+      "visible": [
+        0.9,
+        1
+      ],
+      "params": {
+        "kind": "em",
+        "center": [
+          0.7,
+          3.2
+        ],
+        "radius": 1.0,
+        "amplitude": 1,
+        "profile": true,
+        "label": "EM conductor"
+      },
+      "sign": "sg-em"
+    },
+    {
+      "part": "drillHole",
+      "id": "ddh-1",
+      "visible": [
+        0.94,
+        1
+      ],
+      "params": {
+        "collar": [
+          1.6,
+          3.85
+        ],
+        "dipDeg": 55,
+        "azimuthDeg": 270,
+        "length": 3,
+        "intervals": [
+          {
+            "from": 0.2,
+            "to": 0.34,
+            "zone": "cap"
+          },
+          {
+            "from": 0.34,
+            "to": 0.55,
+            "zone": "znpb"
+          },
+          {
+            "from": 0.55,
+            "to": 0.72,
+            "zone": "cucore"
+          },
+          {
+            "from": 0.72,
+            "to": 2.5,
+            "zone": "feeder",
+            "colour": "#5f7f3a"
+          }
+        ]
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-stockwork",
+      "params": {
+        "target": "stockwork",
+        "window": [
+          0.1,
+          0.3
+        ],
+        "mode": "reveal-down"
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-mound",
+      "params": {
+        "target": "mound",
+        "window": [
+          0.18,
+          0.35
+        ],
+        "mode": "scale-y"
+      }
+    },
+    {
+      "part": "deform",
+      "id": "tilt",
+      "params": {
+        "tiltDeg": -35,
+        "axis": "z",
+        "foldAmp": 0.35,
+        "foldWavelength": 8,
+        "window": [
+          0.48,
+          0.6
+        ],
+        "cover": {
+          "beds": [
+            {
+              "id": "mud",
+              "name": "Younger mud",
+              "thickness": 0.4,
+              "colour": "#55585a",
+              "texture": "sediment"
+            },
+            {
+              "id": "lava",
+              "name": "Younger lava",
+              "thickness": 1.2,
+              "colour": "#8a8577",
+              "texture": "pillow"
+            }
+          ],
+          "window": [
+            0.44,
+            0.48
+          ]
+        }
+      }
+    },
+    {
+      "part": "erosionCut",
+      "id": "erosion",
+      "params": {
+        "fromY": 1.6,
+        "toY": 0.2,
+        "window": [
+          0.62,
+          0.74
+        ]
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "First",
+      "from": 0,
+      "to": 0.5
+    },
+    {
+      "id": "c2",
+      "title": "Second",
+      "from": 0.5,
+      "to": 1
+    }
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "at": 0,
+      "title": "Start",
+      "text": "The start.",
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "id": "s2",
+      "at": 0.5,
+      "from": 0.44,
+      "title": "Middle",
+      "text": "The middle.",
+      "sources": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": 1,
+      "from": 0.9,
+      "title": "End",
+      "text": "The end.",
+      "sources": [
+        "src2"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "host",
+      "name": "Host rocks",
+      "description": "Volcanic rocks around the deposit.",
+      "minerals": [
+        "m1"
+      ],
+      "elements": [
+        "Cu"
+      ],
+      "sources": [
+        "src1"
+      ],
+      "looks": "Demo: what the zone looks like.",
+      "formed": "Demo: how the zone forms.",
+      "matters": "Demo: why the zone matters."
+    },
+    {
+      "id": "feeder",
+      "name": "Feeder",
+      "description": "The fault where hot fluid rises.",
+      "minerals": [
+        "m2"
+      ],
+      "elements": [
+        "Zn"
+      ],
+      "sources": [
+        "src2"
+      ]
+    },
+    {
+      "id": "cap",
+      "name": "Barite-silica cap",
+      "description": "Pale barite and silica on top of the mound.",
+      "minerals": [
+        "m2"
+      ],
+      "elements": [
+        "Zn"
+      ],
+      "sources": [
+        "src2"
+      ]
+    },
+    {
+      "id": "znpb",
+      "name": "Zn-Pb zone",
+      "description": "Sphalerite and galena around the core.",
+      "minerals": [
+        "m2"
+      ],
+      "elements": [
+        "Zn"
+      ],
+      "sources": [
+        "src2"
+      ]
+    },
+    {
+      "id": "cucore",
+      "name": "Cu-rich core",
+      "description": "Chalcopyrite at the base of the mound, above the feeder.",
+      "minerals": [
+        "m1"
+      ],
+      "elements": [
+        "Cu"
+      ],
+      "sources": [
+        "src1"
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "item": "heat",
+      "name": "Demo intrusion",
+      "note": "A demo note that replaces the general words.",
+      "looks": "Demo: what it looks like.",
+      "formed": "Demo: how it forms.",
+      "matters": "Demo: why it matters.",
+      "sources": [
+        "src1"
+      ]
+    }
+  ],
+  "minerals": [
+    {
+      "id": "m1",
+      "name": "Mineral one",
+      "formula": "CuFeS2",
+      "colour": "#c8a415",
+      "zones": [
+        "host"
+      ],
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "id": "m2",
+      "name": "Mineral two",
+      "formula": "ZnS",
+      "colour": "#5a4a3a",
+      "zones": [
+        "feeder"
+      ],
+      "sources": [
+        "src2"
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "symbol": "Cu",
+      "role": "ore",
+      "note": "Main metal.",
+      "zones": [
+        "host"
+      ],
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "symbol": "Zn",
+      "role": "by-product",
+      "note": "Side metal.",
+      "zones": [
+        "feeder"
+      ],
+      "sources": [
+        "src2"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "sg1",
+      "name": "Sign one",
+      "whatYouSee": "A rusty cap.",
+      "howFound": "Walk the ridge.",
+      "why": "Iron oxidises at the surface.",
+      "madeAtStage": "s2",
+      "zones": [
+        "host",
+        "feeder"
+      ],
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "id": "sg-gossan",
+      "name": "Gossan",
+      "whatYouSee": "A rusty, crumbly patch of iron oxide on the ground.",
+      "howFound": "Prospecting and mapping.",
+      "why": "Sulfide at the surface weathers to iron oxide.",
+      "madeAtStage": "s3",
+      "zones": [
+        "cap"
+      ],
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "id": "sg-till",
+      "name": "Mineralised boulder train",
+      "whatYouSee": "Rusty and brassy boulders spread down-ice of the deposit.",
+      "howFound": "Boulder tracing and till sampling.",
+      "why": "Ice eroded the outcrop and carried pieces down-ice.",
+      "madeAtStage": "s3",
+      "zones": [
+        "cap"
+      ],
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "id": "sg-em",
+      "name": "EM conductor",
+      "whatYouSee": "A strong electromagnetic response over the ore.",
+      "howFound": "Ground or airborne EM survey.",
+      "why": "Massive sulfide conducts electricity.",
+      "madeAtStage": "s3",
+      "zones": [
+        "znpb"
+      ],
+      "sources": [
+        "src2"
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "t1",
+      "name": "Type one",
+      "colour": "#3366aa",
+      "description": "A test type.",
+      "sources": [
+        "src1"
+      ]
+    }
+  ],
+  "map": {
+    "extent": [
+      -59.6,
+      46.5,
+      -52.5,
+      51.8
+    ],
+    "coastline": "newfoundland"
+  },
+  "occurrences": [
+    {
+      "name": "Site A",
+      "type": "t1",
+      "metals": [
+        "Cu"
+      ],
+      "status": "deposit",
+      "lat": 47.5,
+      "lon": -55,
+      "note": "Test site.",
+      "sources": [
+        "src1"
+      ]
+    },
+    {
+      "name": "Site B",
+      "type": "t1",
+      "metals": [
+        "Zn"
+      ],
+      "status": "prospect",
+      "lat": 49,
+      "lon": -56,
+      "note": "Test site.",
+      "sources": [
+        "src2"
+      ]
+    }
+  ],
+  "limits": [
+    "This topic is a test and simplifies everything."
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "cite": "Test source one",
+      "short": "Test source 1",
+      "url": "https://example.org/one",
+      "checked": true
+    },
+    {
+      "id": "src2",
+      "cite": "Test source two",
+      "checked": false
+    }
+  ]
+}

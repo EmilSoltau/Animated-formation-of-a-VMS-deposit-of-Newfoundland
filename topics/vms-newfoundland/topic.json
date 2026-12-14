@@ -1,0 +1,2410 @@
+{
+  "id": "vms-newfoundland",
+  "title": "VMS deposits of Newfoundland",
+  "oneLine": "How a volcanogenic massive sulfide deposit forms on the sea floor, what happens to it later, and what a prospector in Newfoundland looks for today.",
+  "summary": "Volcanogenic massive sulfide (VMS) deposits are lenses of metal sulfide that formed where hot fluid vented on the sea floor in volcanic belts. Newfoundland has more than 40 of them, mainly in the Dunnage Zone, which is made of Cambrian to Ordovician island arcs and back-arc basins of the Iapetus Ocean. This page follows one composite deposit from formation through burial, mountain building, erosion and glaciation to today, and shows the signs that lead a prospector to it.",
+  "durationSec": 116,
+  "block": {
+    "width": 12,
+    "depth": 8,
+    "height": 5,
+    "seaLevelY": 1.6
+  },
+  "scene": [
+    {
+      "part": "seaFloor",
+      "id": "floor",
+      "visible": [
+        0,
+        0.4783
+      ],
+      "params": {
+        "roughness": 0.12
+      }
+    },
+    {
+      "part": "layerBlock",
+      "id": "rock",
+      "zone": "host",
+      "params": {
+        "layers": [
+          {
+            "id": "felsic",
+            "name": "Felsic volcanic rocks (rhyolite flows and breccia)",
+            "thickness": 1.3,
+            "colour": "#c4ad82",
+            "texture": "tuff"
+          },
+          {
+            "id": "pillows",
+            "name": "Pillow basalt",
+            "thickness": 1.5,
+            "colour": "#4d5a4a",
+            "texture": "pillow"
+          },
+          {
+            "id": "flows",
+            "name": "Massive basalt flows and dykes",
+            "thickness": 2.2,
+            "colour": "#5c665f",
+            "texture": "massive"
+          }
+        ]
+      }
+    },
+    {
+      "part": "cutFace",
+      "id": "faces",
+      "params": {
+        "block": "rock",
+        "faces": [
+          "front",
+          "right"
+        ]
+      }
+    },
+    {
+      "part": "heatSource",
+      "id": "magma",
+      "visible": [
+        0,
+        0.4345
+      ],
+      "params": {
+        "center": [
+          -1.0,
+          -4.9,
+          2.4
+        ],
+        "radius": 2.2,
+        "glow": [
+          0.0,
+          0.0497
+        ]
+      }
+    },
+    {
+      "part": "fault",
+      "id": "growth-fault",
+      "visible": [
+        0.4924,
+        1
+      ],
+      "params": {
+        "a": [
+          2.3,
+          0,
+          5
+        ],
+        "b": [
+          1.7,
+          0,
+          -5
+        ],
+        "depth": 5,
+        "offset": 0.45,
+        "offsetWindow": [
+          0.5214,
+          0.5628
+        ]
+      }
+    },
+    {
+      "part": "fluidFlow",
+      "id": "convection",
+      "visible": [
+        0.0414,
+        0.4345
+      ],
+      "params": {
+        "paths": [
+          [
+            [
+              -5.3,
+              -0.05,
+              4.06
+            ],
+            [
+              -5.1,
+              -1.6,
+              4.06
+            ],
+            [
+              -4.6,
+              -2.8,
+              4.06
+            ],
+            [
+              -3.4,
+              -3.4,
+              4.06
+            ],
+            [
+              -2.1,
+              -3.2,
+              4.06
+            ],
+            [
+              -1.4,
+              -2.3,
+              4.06
+            ],
+            [
+              -1.0,
+              -1.2,
+              4.06
+            ],
+            [
+              -0.85,
+              -0.05,
+              4.06
+            ]
+          ],
+          [
+            [
+              4.9,
+              -0.05,
+              4.06
+            ],
+            [
+              4.7,
+              -1.8,
+              4.06
+            ],
+            [
+              3.9,
+              -3.0,
+              4.06
+            ],
+            [
+              2.2,
+              -3.5,
+              4.06
+            ],
+            [
+              0.6,
+              -3.1,
+              4.06
+            ],
+            [
+              -0.3,
+              -2.2,
+              4.06
+            ],
+            [
+              -0.65,
+              -1.1,
+              4.06
+            ],
+            [
+              -0.75,
+              -0.05,
+              4.06
+            ]
+          ],
+          [
+            [
+              -3.2,
+              -0.05,
+              4.06
+            ],
+            [
+              -3.0,
+              -1.3,
+              4.06
+            ],
+            [
+              -2.3,
+              -2.1,
+              4.06
+            ],
+            [
+              -1.4,
+              -1.8,
+              4.06
+            ],
+            [
+              -0.95,
+              -0.9,
+              4.06
+            ],
+            [
+              -0.85,
+              -0.05,
+              4.06
+            ]
+          ],
+          [
+            [
+              2.9,
+              -0.05,
+              4.06
+            ],
+            [
+              2.7,
+              -1.2,
+              4.06
+            ],
+            [
+              1.9,
+              -2.0,
+              4.06
+            ],
+            [
+              0.7,
+              -1.9,
+              4.06
+            ],
+            [
+              -0.5,
+              -0.9,
+              4.06
+            ],
+            [
+              -0.75,
+              -0.05,
+              4.06
+            ]
+          ]
+        ],
+        "count": 600,
+        "speed": 3,
+        "hot": "#ff5a1f",
+        "cold": "#3a7bd5"
+      }
+    },
+    {
+      "part": "bodyShell",
+      "id": "alteration-pipe",
+      "sign": "sg-alteration",
+      "label": {
+        "text": "Alteration",
+        "at": [
+          -0.7,
+          0.3,
+          3.0
+        ],
+        "visible": [
+          0.79,
+          0.82
+        ]
+      },
+      "params": {
+        "shape": "cone",
+        "center": [
+          -0.8500000000000001,
+          0.0,
+          3.85
+        ],
+        "size": [
+          4.2,
+          3.0,
+          3.2
+        ],
+        "shells": [
+          {
+            "zone": "sericite",
+            "scale": 1,
+            "colour": "#cfd58a"
+          },
+          {
+            "zone": "chlorite",
+            "scale": 0.58,
+            "colour": "#4f6b45"
+          }
+        ]
+      }
+    },
+    {
+      "part": "pipe",
+      "id": "stockwork",
+      "zone": "stockwork",
+      "params": {
+        "top": [
+          -0.8,
+          0,
+          3.85
+        ],
+        "bottom": [
+          -0.85,
+          -1.55,
+          3.85
+        ],
+        "radius": 0.85,
+        "veins": 160,
+        "colour": "#c9a43a"
+      }
+    },
+    {
+      "part": "bodyShell",
+      "id": "mound",
+      "params": {
+        "shape": "mound",
+        "center": [
+          -0.8,
+          -0.02,
+          3.85
+        ],
+        "size": [
+          3.0,
+          0.6,
+          2.4
+        ],
+        "shells": [
+          {
+            "zone": "cap",
+            "scale": 1,
+            "colour": "#f3f1ea"
+          },
+          {
+            "zone": "znpb",
+            "scale": 0.78,
+            "colour": "#6b5845"
+          },
+          {
+            "zone": "cucore",
+            "scale": 0.5,
+            "colour": "#c9a227"
+          }
+        ]
+      }
+    },
+    {
+      "part": "bodyShell",
+      "id": "exhalite-north",
+      "sign": "sg-exhalite",
+      "label": {
+        "text": "Exhalite",
+        "at": [
+          0.45,
+          0.35,
+          -1.0
+        ],
+        "visible": [
+          0.79,
+          0.82
+        ]
+      },
+      "params": {
+        "shape": "lens",
+        "center": [
+          -0.5,
+          0.03,
+          1.2
+        ],
+        "size": [
+          8.4,
+          0.12,
+          2.9
+        ],
+        "shells": [
+          {
+            "zone": "exhalite",
+            "scale": 1,
+            "colour": "#b8321f"
+          }
+        ]
+      }
+    },
+    {
+      "part": "bodyShell",
+      "id": "exhalite-east",
+      "sign": "sg-exhalite",
+      "params": {
+        "shape": "lens",
+        "center": [
+          2.05,
+          0.03,
+          2.95
+        ],
+        "size": [
+          3.0,
+          0.12,
+          5.6
+        ],
+        "shells": [
+          {
+            "zone": "exhalite",
+            "scale": 1,
+            "colour": "#b8321f"
+          }
+        ]
+      }
+    },
+    {
+      "part": "vent",
+      "id": "smokers-early",
+      "zone": "cucore",
+      "visible": [
+        0.1655,
+        0.2731
+      ],
+      "params": {
+        "position": [
+          -0.8,
+          0.0,
+          3.5500000000000003
+        ],
+        "chimneys": 4,
+        "height": 0.4,
+        "plume": "black",
+        "collapse": [
+          0.2317,
+          0.2731
+        ]
+      }
+    },
+    {
+      "part": "vent",
+      "id": "smokers-mound",
+      "zone": "cucore",
+      "visible": [
+        0.269,
+        0.4386
+      ],
+      "params": {
+        "position": [
+          -0.8,
+          0.55,
+          3.5
+        ],
+        "chimneys": 3,
+        "height": 0.35,
+        "plume": "black"
+      }
+    },
+    {
+      "part": "vent",
+      "id": "white-smokers",
+      "zone": "cap",
+      "visible": [
+        0.3641,
+        0.4386
+      ],
+      "params": {
+        "position": [
+          0.1499999999999999,
+          0.22,
+          3.25
+        ],
+        "chimneys": 2,
+        "height": 0.22,
+        "plume": "white"
+      }
+    },
+    {
+      "part": "seaSurface",
+      "id": "sea",
+      "visible": [
+        0,
+        0.4783
+      ],
+      "params": {
+        "opacity": 0.35
+      }
+    },
+    {
+      "part": "ice",
+      "id": "ice-sheet",
+      "visible": [
+        0.6372,
+        0.6869
+      ],
+      "params": {
+        "thickness": 1.2,
+        "direction": [
+          0.4,
+          -1
+        ],
+        "window": [
+          0.6372,
+          0.6869
+        ]
+      }
+    },
+    {
+      "part": "tillTrain",
+      "id": "boulder-train",
+      "sign": "sg-boulders",
+      "visible": [
+        0.6538,
+        1
+      ],
+      "label": {
+        "text": "Mineralised boulders",
+        "at": [
+          2.5,
+          0.35,
+          -0.6
+        ],
+        "visible": [
+          0.695,
+          0.77
+        ]
+      },
+      "params": {
+        "source": [
+          1.0,
+          2.95
+        ],
+        "direction": [
+          0.4,
+          -1
+        ],
+        "length": 6,
+        "spread": 1.3,
+        "boulders": 140,
+        "iceArrow": true
+      }
+    },
+    {
+      "part": "gossan",
+      "id": "gossan",
+      "zone": "gossan",
+      "sign": "sg-gossan",
+      "visible": [
+        0.77,
+        1
+      ],
+      "label": {
+        "text": "Gossan",
+        "at": [
+          0.5,
+          0.3,
+          4.0
+        ],
+        "visible": [
+          0.79,
+          0.82
+        ]
+      },
+      "params": {
+        "center": [
+          0.8,
+          3.6
+        ],
+        "radius": 0.7,
+        "colour": "#9a4a22",
+        "window": [
+          0.772,
+          0.797
+        ]
+      }
+    },
+    {
+      "part": "surveyOverlay",
+      "id": "till-anomaly",
+      "sign": "sg-till",
+      "visible": [
+        0.712,
+        0.77
+      ],
+      "label": {
+        "text": "Cu-Zn in till",
+        "at": [
+          2.5,
+          0.3,
+          2.4
+        ]
+      },
+      "params": {
+        "kind": "till-geochem",
+        "center": [
+          1.4,
+          2.0
+        ],
+        "radius": 0.75,
+        "amplitude": 1,
+        "profile": false,
+        "label": "Cu-Zn in till",
+        "window": [
+          0.715,
+          0.748
+        ],
+        "others": [
+          {
+            "center": [
+              1.8,
+              0.8
+            ],
+            "size": [
+              0.8,
+              0.9
+            ],
+            "amplitude": 0.5
+          },
+          {
+            "center": [
+              2.3,
+              -0.5
+            ],
+            "size": [
+              0.95,
+              1.0
+            ],
+            "amplitude": 0.28
+          }
+        ]
+      }
+    },
+    {
+      "part": "surveyOverlay",
+      "id": "em",
+      "sign": "sg-em",
+      "visible": [
+        0.82,
+        0.885
+      ],
+      "label": {
+        "text": "Lens conducts",
+        "at": [
+          1.2,
+          2.6,
+          3.85
+        ]
+      },
+      "params": {
+        "kind": "em",
+        "center": [
+          1.2,
+          3.85
+        ],
+        "radius": 0.8,
+        "amplitude": 1,
+        "profile": true,
+        "label": "EM conductor",
+        "window": [
+          0.822,
+          0.858
+        ],
+        "others": [
+          {
+            "center": [
+              0.32,
+              -1.2
+            ],
+            "size": [
+              0.28,
+              2.2
+            ],
+            "amplitude": 0.6,
+            "label": "Graphite mud conducts too"
+          }
+        ]
+      }
+    },
+    {
+      "part": "surveyOverlay",
+      "id": "gravity",
+      "sign": "sg-gravity",
+      "visible": [
+        0.885,
+        0.945
+      ],
+      "params": {
+        "kind": "gravity",
+        "center": [
+          1.2,
+          3.85
+        ],
+        "radius": 1.1,
+        "amplitude": 1,
+        "profile": true,
+        "label": "Gravity high",
+        "window": [
+          0.887,
+          0.923
+        ]
+      },
+      "label": {
+        "text": "Gravity high",
+        "at": [
+          1.2,
+          2.6,
+          3.85
+        ]
+      }
+    },
+    {
+      "part": "drillHole",
+      "id": "ddh-1",
+      "visible": [
+        0.945,
+        1
+      ],
+      "label": {
+        "text": "Drill hole",
+        "at": [
+          2.45,
+          1.0,
+          3.85
+        ]
+      },
+      "params": {
+        "collar": [
+          1.6,
+          3.85
+        ],
+        "dipDeg": 55,
+        "azimuthDeg": 270,
+        "length": 2.2,
+        "intervals": [
+          {
+            "from": 0.15,
+            "to": 0.29,
+            "zone": "cap"
+          },
+          {
+            "from": 0.29,
+            "to": 0.5,
+            "zone": "znpb"
+          },
+          {
+            "from": 0.5,
+            "to": 0.66,
+            "zone": "cucore"
+          },
+          {
+            "from": 0.66,
+            "to": 1.57,
+            "zone": "stockwork",
+            "colour": "#5a6b2e"
+          }
+        ],
+        "window": [
+          0.95,
+          0.98
+        ]
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-alteration",
+      "params": {
+        "target": "alteration-pipe",
+        "window": [
+          0.0952,
+          0.331
+        ],
+        "mode": "reveal-down"
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-stockwork",
+      "params": {
+        "target": "stockwork",
+        "window": [
+          0.0993,
+          0.331
+        ],
+        "mode": "reveal-down"
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-mound",
+      "params": {
+        "target": "mound",
+        "window": [
+          0.2234,
+          0.2772
+        ],
+        "mode": "scale-y"
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-exhalite-north",
+      "params": {
+        "target": "exhalite-north",
+        "window": [
+          0.3641,
+          0.4138
+        ],
+        "mode": "scale-xyz"
+      }
+    },
+    {
+      "part": "growth",
+      "id": "grow-exhalite-east",
+      "params": {
+        "target": "exhalite-east",
+        "window": [
+          0.3641,
+          0.4138
+        ],
+        "mode": "scale-xyz"
+      }
+    },
+    {
+      "part": "deform",
+      "id": "mountain-building",
+      "params": {
+        "tiltDeg": -35,
+        "axis": "z",
+        "foldAmp": 0.3,
+        "foldWavelength": 8,
+        "window": [
+          0.4966,
+          0.5628
+        ],
+        "cover": {
+          "beds": [
+            {
+              "id": "mud",
+              "name": "Black mud and chert",
+              "thickness": 0.2,
+              "colour": "#34363b",
+              "texture": "sediment"
+            },
+            {
+              "id": "lava",
+              "name": "Younger pillow lava",
+              "thickness": 0.85,
+              "colour": "#5f6f70",
+              "texture": "pillow"
+            },
+            {
+              "id": "debris",
+              "name": "Ash and broken volcanic rock",
+              "thickness": 0.55,
+              "colour": "#a08f78",
+              "texture": "tuff"
+            }
+          ],
+          "window": [
+            0.4403,
+            0.48
+          ]
+        }
+      }
+    },
+    {
+      "part": "erosionCut",
+      "id": "erosion",
+      "params": {
+        "fromY": 1.6,
+        "toY": 0.15,
+        "window": [
+          0.5793,
+          0.6207
+        ]
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "formation",
+      "title": "Formation",
+      "from": 0,
+      "to": 0.4552
+    },
+    {
+      "id": "after",
+      "title": "After",
+      "from": 0.4552,
+      "to": 0.7034
+    },
+    {
+      "id": "today",
+      "title": "Today",
+      "from": 0.7034,
+      "to": 1
+    }
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "at": 0.0,
+      "title": "Sea floor over a magma chamber",
+      "text": "About 515 to 455 million years ago, chains of volcanic islands (island arcs) and the basins behind them (back-arc basins) lay in the Iapetus Ocean. Their rocks now make up the Dunnage Zone of central Newfoundland. Some arcs lay near Laurentia, the old North American margin (now the Notre Dame Subzone). Others lay near Gondwana (now the Exploits Subzone). The arcs were splitting apart (arc rifting), and magma rose to sit below the sea floor. The block shows a small piece of that sea floor. Rhyolite and basalt lavas are on top. A magma chamber lies below. In the next stages it heats up and glows.",
+      "camera": {
+        "position": [
+          9,
+          4.5,
+          15
+        ],
+        "target": [
+          -0.5,
+          -2.2,
+          1.5
+        ]
+      },
+      "sources": [
+        "piercey2007",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "s2",
+      "at": 0.0579,
+      "title": "Seawater sinks and heats up",
+      "text": "Cold seawater soaks down through cracks in the lavas. Near the hot rock above the magma it heats up. Hot water is lighter, so it rises again. This sets up a slow loop. Water goes down over a wide area and comes back up in a narrow zone. Blue marks cold water, orange marks hot water.",
+      "camera": {
+        "position": [
+          4,
+          2.5,
+          18
+        ],
+        "target": [
+          0,
+          -2.2,
+          3
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": 0.1572,
+      "from": 0.0952,
+      "title": "Hot fluid takes metals from the rock",
+      "text": "On its way, the water reacts with the rock. Magnesium from seawater goes into new minerals, and the water turns slightly acidic. The hot, salty fluid can now carry copper, zinc, lead, iron and sulfur that it takes from the rocks. In the upflow zone the rocks also lose sodium. That sodium loss is a sign that geologists use today. Here the altered zone starts to grow down from the sea floor.",
+      "camera": {
+        "position": [
+          2,
+          1.5,
+          12
+        ],
+        "target": [
+          -0.9,
+          -1.8,
+          3.6
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "s4",
+      "at": 0.1821,
+      "title": "The fluid vents as black smokers",
+      "text": "The hot fluid rises fast along faults and fractures. It leaves the sea floor at up to about 350 to 400 degrees C and meets cold seawater. The sudden cooling makes metal sulfides form at once, as fine black grains. They make a black plume and build chimneys around the vent. These are black smokers. The cone of altered rock under the vent is the path of the fluid. Stage 7 explains its parts.",
+      "camera": {
+        "position": [
+          0.6,
+          1.6,
+          9
+        ],
+        "target": [
+          -0.8,
+          0.1,
+          3.4
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "s5",
+      "at": 0.2814,
+      "from": 0.2234,
+      "title": "Sulfide builds a mound",
+      "text": "Cooling makes pyrite, chalcopyrite and sphalerite drop out of the fluid. Chimneys grow, fall over and are buried by new ones. Their debris builds a mound of massive sulfide. Some sulfide also fills pores in the rock just below the sea floor. At Duck Pond and Boundary in central Newfoundland, much of the ore formed this way, by replacing rock below the sea floor. A mound of average size may take some thousands of years to grow.",
+      "camera": {
+        "position": [
+          0.6,
+          1.6,
+          9
+        ],
+        "target": [
+          -0.8,
+          0.1,
+          3.4
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": 0.3228,
+      "title": "Copper moves to the core",
+      "text": "Hot fluid keeps flowing up through the mound and heats its base. There, chalcopyrite replaces earlier zinc and lead minerals. The zinc and lead move up and out and settle again as sphalerite and galena where the mound is cooler. This is called zone refining. The result is a copper-rich core over the feeder, under a zinc-lead upper and outer part. The lenses at Duck Pond show this order: pyrite at the rim, then zinc, then copper in the middle. In the block, the pale rim around the mound is the barite and silica cap, not this pyrite rim.",
+      "camera": {
+        "position": [
+          0.2,
+          1.0,
+          10.5
+        ],
+        "target": [
+          -0.8,
+          -0.6,
+          3.8
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "s7",
+      "at": 0.4138,
+      "from": 0.3641,
+      "title": "Feeder, alteration pipe and exhalite",
+      "text": "Below the mound, the path of the fluid is now a stockwork: a dense net of quartz and sulfide veins. Around it the rock is altered in a pipe shape. Green chlorite fills the core of the pipe. Pale sericite (fine white mica) and quartz lie outside it. On top and at the edges of the mound, cooler fluid leaves barite and silica: a pale cap, with white smokers. Fine particles from the plume settle around the mound as a thin layer of chert and iron oxide. This layer is an exhalite.",
+      "camera": {
+        "position": [
+          1.5,
+          0.2,
+          11
+        ],
+        "target": [
+          -0.8,
+          -1.2,
+          3.8
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": 0.4841,
+      "from": 0.4386,
+      "title": "Burial: few vent systems get this far",
+      "text": "This step decides if a deposit survives. Sulfide that lies open to seawater rusts and falls apart. Only a mound that is covered quickly is likely to last, so few vent systems end up as a VMS deposit. The block shows three kinds of cover, but one can be enough. Black mud settles between eruptions. New lava flows over the mound. Ash and broken rock rush down a slope and land almost at once. Three more things can help: deep water with very little oxygen, a cap of silica or barite from the vents, and ore that forms below the sea floor. At Lemarchant in Newfoundland, pillow lava lies on thin black mudstone that holds sulfide.",
+      "camera": {
+        "position": [
+          9,
+          4.5,
+          15
+        ],
+        "target": [
+          0,
+          -1.5,
+          1.5
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": 0.5669,
+      "from": 0.4924,
+      "title": "Mountain building",
+      "text": "The Iapetus Ocean closed. The arcs collided with each other and with the edge of ancient North America (Laurentia). Slices of ocean crust were pushed onto that edge. The rocks were tilted, folded and cut by faults. Faults also moved pieces of deposits away from their roots. At Duck Pond, a thrust fault may have separated the ore lens from its feeder pipe. The fault drawn in the block offsets only the layers. It does not cut the ore body.",
+      "camera": {
+        "position": [
+          9,
+          4.5,
+          15
+        ],
+        "target": [
+          0,
+          -1.5,
+          1.5
+        ]
+      },
+      "sources": [
+        "piercey-hinchey2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": 0.6248,
+      "from": 0.5752,
+      "title": "Uplift and erosion",
+      "text": "Over a very long time the mountains rose and wore down. By Silurian time, gravel was already being laid down on eroded arc rocks near Springdale. Erosion cut a flat surface across the tilted rocks. Now the ore lens, its alteration pipe and the exhalite reach the surface. They show on the cut as bands and patches in the bedrock. Erosion can also remove ore. At Boundary, one idea is that the middle of a single lens was worn away. Newer data favour another idea: a fault moved one part away from the others.",
+      "camera": {
+        "position": [
+          4,
+          9.5,
+          13
+        ],
+        "target": [
+          0.3,
+          -0.8,
+          1.8
+        ]
+      },
+      "sources": [
+        "piercey-hinchey2012",
+        "squires-moore2004",
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "s11",
+      "at": 0.6952,
+      "from": 0.6331,
+      "title": "Ice spreads the evidence",
+      "text": "In the last ice age, ice caps covered Newfoundland. The ice ground over the outcrop and picked up blocks and grains of sulfide and altered rock. It dropped them down-ice as till. The result is a dispersal train: a fan of boulders and metal-rich till that leads back to the source. In Newfoundland these trains are mostly short (a few kilometres) and diffuse, because the island was covered by several small ice caps, not one large ice sheet. Most of the ice melted about 10,000 years ago.",
+      "camera": {
+        "position": [
+          5,
+          8,
+          10
+        ],
+        "target": [
+          1.3,
+          -0.2,
+          1.5
+        ]
+      },
+      "sources": [
+        "batterson-liverman2000",
+        "mcclenaghan2013"
+      ]
+    },
+    {
+      "id": "s12",
+      "at": 0.755,
+      "from": 0.712,
+      "title": "Step 1: follow the till",
+      "text": "A prospector often starts with loose till, not with bedrock. The ice ground up ore and mixed it into the till. Samples are taken on a grid and tested in a lab. Each pin is one sample, and a darker pin holds more copper and zinc. The high values and the boulders form a trail that points back up-ice to the source. This matters because it cuts a large region down to a smaller area to search. The limit: in Newfoundland these trails are short and spread out, so they do not give an exact spot.",
+      "camera": {
+        "position": [
+          4,
+          9.5,
+          11.5
+        ],
+        "target": [
+          1.4,
+          -0.3,
+          1.4
+        ]
+      },
+      "sources": [
+        "mcclenaghan2013",
+        "batterson-liverman2000"
+      ]
+    },
+    {
+      "id": "s13",
+      "at": 0.805,
+      "from": 0.77,
+      "title": "Step 2: find the gossan",
+      "text": "Up-ice, the trail ends at rusty ground: a gossan. Look at the front of the block. The lens comes to the surface right below it, and air and rain turned its sulfide to iron oxides. Altered rock and the thin exhalite bed show on the ground beside it. This matters because a gossan is the weathered top of the sulfide itself, so it marks the spot. The limit: rust does not tell how large the lens is, or how much copper and zinc it holds. Some deposits have no gossan at all. Duck Pond lies about 200 m down or deeper.",
+      "camera": {
+        "position": [
+          2.2,
+          5.2,
+          11.5
+        ],
+        "target": [
+          0.6,
+          -0.5,
+          2.6
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "s14",
+      "at": 0.862,
+      "from": 0.82,
+      "title": "Step 3: EM survey - does it conduct?",
+      "text": "Now the prospector looks below the ground. A wire loop makes a changing magnetic field. It drives small currents in rock that conducts, and the survey measures the field of those currents. The curve peaks over the lens, because its sulfide grains touch and carry current. But a long band lights up too: the black mud from the burial. It holds graphite, and in a real survey that can look as strong as ore. So EM finds hidden conductors, but it can not tell copper ore from graphite, or from pyrite with no value.",
+      "camera": {
+        "position": [
+          -2.2,
+          6,
+          13.8
+        ],
+        "target": [
+          0.6,
+          -0.1,
+          1.6
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "s15",
+      "at": 0.927,
+      "from": 0.885,
+      "title": "Step 4: gravity - is it heavy?",
+      "text": "A gravity meter measures tiny differences in the pull of the Earth. The arrow grows over the lens, because sulfide is much denser than the rock around it. Over the black mud there is no peak, because graphite is light. So the two surveys work as a pair. A target that conducts but is not heavy may be graphite or wet ground. One that conducts and is heavy may be massive sulfide, and the peak helps to estimate how much. The limit: pyrite with no value is heavy too. Gravity does not show copper or zinc.",
+      "camera": {
+        "position": [
+          -2.2,
+          6,
+          13.8
+        ],
+        "target": [
+          0.6,
+          -0.1,
+          1.6
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "s16",
+      "at": 0.985,
+      "from": 0.945,
+      "title": "Step 5: drill the target",
+      "text": "The signs now point to one spot. Till gave the area, the gossan marked sulfide, EM found a conductor and gravity showed that it is heavy. Only a drill hole can prove what is there. This one cuts the barite cap, the zinc-lead zone, the copper core and the stockwork. That order tells how the lens formed: cooler minerals outside, copper from the hottest fluid inside, the feeder below. Lab tests and more holes must show how rich and how large it is. In Newfoundland, drilling an EM conductor led to the Boundary West showing.",
+      "camera": {
+        "position": [
+          3.2,
+          3.6,
+          11.5
+        ],
+        "target": [
+          0.9,
+          -0.5,
+          2.6
+        ]
+      },
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "cucore",
+      "name": "Copper-rich core",
+      "description": "The base and middle of the sulfide lens, right above the feeder. The hottest fluid passed here, so chalcopyrite (with pyrite or pyrrhotite) took over from earlier zinc and lead minerals.",
+      "minerals": [
+        "chalcopyrite",
+        "pyrite",
+        "pyrrhotite"
+      ],
+      "elements": [
+        "Cu",
+        "Au"
+      ],
+      "looks": "Massive sulfide: more than 40 percent of the rock is sulfide minerals. Here it is mostly pyrite and chalcopyrite. In the block it is the gold-coloured centre of the lens.",
+      "formed": "The first minerals to settle were the cooler ones, such as sphalerite, barite and silica, at up to about 250 degrees C. When the fluid reached about 350 degrees C, chalcopyrite replaced the zinc and lead minerals at the base of the lens.",
+      "matters": "This is the copper-rich ore of the lens. It sits over the feeder, so it shows where the hottest fluid came in. At Golden Grove in Australia, the highest copper grades match the place where geologists infer an old fault that was active while the ore formed.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "znpb",
+      "name": "Zinc-lead upper and outer part",
+      "description": "The cooler top and edges of the lens. Sphalerite and galena with pyrite settled here after zinc and lead were moved out of the hot core. Silver and gold can be enriched here.",
+      "minerals": [
+        "sphalerite",
+        "galena",
+        "pyrite"
+      ],
+      "elements": [
+        "Zn",
+        "Pb",
+        "Ag",
+        "Au"
+      ],
+      "looks": "Massive sulfide rich in sphalerite, with galena and pyrite. It wraps around the copper-rich core as the top and outer margin of the lens.",
+      "formed": "Hot fluid at the base of the lens replaced the early zinc and lead minerals. The zinc and lead moved up and out. They settled again as new sphalerite and galena in the cooler parts. This is called zone refining.",
+      "matters": "Most of the zinc and lead is here. Deposits with much felsic rock, such as Buchans, are the richest in these two metals. Zone refining may also enrich gold here. Sphalerite conducts electricity poorly, so zinc-rich ore can be hard to see in an EM survey.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "id": "cap",
+      "name": "Barite and silica cap",
+      "description": "Pale barite and silica on top of and around the lens, left by cooler fluid at the margins. Barite is common in deposits with felsic rocks below them, such as Buchans and Lemarchant.",
+      "minerals": [
+        "barite",
+        "quartz"
+      ],
+      "elements": [
+        "Ba",
+        "Ag"
+      ],
+      "looks": "Pale barite and silica along the top and margins of the lens. In some deposits a cap of chert, a rock made of very fine quartz, lies over the sulfide.",
+      "formed": "Barite and silica settle at up to about 250 degrees C, so they form where the fluid is cooler. The barium comes from feldspar in the felsic rocks below. Hot fluid leached it out on its way up.",
+      "matters": "Barite can lead to ore. The outcrop where a prospector discovered the Buchans ore is barite breccia with pieces of sulfide in it.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "stockwork",
+      "name": "Stockwork feeder",
+      "description": "The pathway of the ore fluid under the lens: a net of quartz, chalcopyrite and pyrite veins in strongly altered rock. It often widens upward like an upside-down funnel. Some stockworks are rich in copper, as at Little Deer (where stringer ore was mined) and the Ming footwall zone.",
+      "minerals": [
+        "chalcopyrite",
+        "pyrite",
+        "pyrrhotite",
+        "quartz",
+        "chlorite"
+      ],
+      "elements": [
+        "Cu"
+      ],
+      "looks": "Many veins that cross each other, filled with quartz, chlorite and chalcopyrite, with or without pyrite. The rock between them can be so altered that you can no longer tell what it was.",
+      "formed": "Hot fluid rose through this rock on its way to the sea floor. It left minerals in the cracks and altered the rock beside them.",
+      "matters": "It marks the feeder, and the lens normally lies above it. Most stockworks are tens of metres thick, and a few are hundreds of metres. Some are rich enough to mine for their copper alone. The stockwork at Kidd Creek in Canada was mined for decades.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "chlorite",
+      "name": "Alteration pipe: chlorite core",
+      "description": "Strongly altered rock in the centre of the upflow zone. Iron- and magnesium-rich chlorite with quartz and pyrite has replaced the volcanic rock. Sodium is strongly depleted. At the Ming mine, the rhyolite in this zone is turned into intense chlorite, with blue quartz eyes left over.",
+      "minerals": [
+        "chlorite",
+        "quartz",
+        "pyrite"
+      ],
+      "elements": [
+        "Mg",
+        "Na"
+      ],
+      "looks": "Green rock made mostly of chlorite and quartz, with pyrite. Little or nothing of the first minerals of the lava may be left.",
+      "formed": "The alteration was strongest here, in the middle of the upflow. Hot fluid turned volcanic glass and minerals into chlorite and quartz. In many deposits the chlorite in the core is rich in iron, and chlorite at the edges has more magnesium. This is probably because seawater did not dilute the ore fluid in the core. A few deposits show the opposite.",
+      "matters": "Strong chlorite with quartz, pyrite and sodium loss can mean you are close to the main fluid path, so ore may be near. Chlorite alone is not proof, because it also forms in wide areas of altered lava. At Boundary, chlorite lies next to the ore and grades out into sericite and quartz.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "sericite",
+      "name": "Alteration pipe: sericite outer zone",
+      "description": "Weaker alteration around the chlorite core. Sericite (fine white mica), quartz and pyrite have replaced feldspar and glass. Potassium is added and sodium is lost. This zone is larger than the ore, so it is a bigger target.",
+      "minerals": [
+        "sericite",
+        "quartz",
+        "pyrite"
+      ],
+      "elements": [
+        "K",
+        "Na",
+        "Tl"
+      ],
+      "looks": "Pale rock with sericite, quartz and pyrite. Where the alteration is weak, the rock can look earthy. In the field that is hard to tell from ordinary weathering, so lab tests help.",
+      "formed": "Farther from the centre of the upflow the alteration was less intense. The fluid turned feldspar and glass into fine white mica. Potassium went into the rock and sodium went out.",
+      "matters": "It surrounds the chlorite core, so you often meet it first when you walk toward ore. Sodium loss and a rise in thallium can show the way even where you see no sulfide.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "exhalite",
+      "name": "Exhalite horizon",
+      "description": "A thin layer of chert and iron oxide, with some sulfide, that settled from the vent plume onto the sea floor. It lies at the same level as the lens and can run far beyond it. Close to ore it carries more base and trace metals.",
+      "minerals": [
+        "quartz",
+        "hematite",
+        "pyrite"
+      ],
+      "elements": [
+        "Ba",
+        "As",
+        "Sb",
+        "Tl",
+        "Hg"
+      ],
+      "looks": "A bed or lens that follows the layering, from a few centimetres to several metres thick. It can be red jasper, iron formation, pale chert or a pyrite-rich bed. Many show very thin layers.",
+      "formed": "Particles rich in iron and silica, some with manganese and barium, came out of the vents and the plume. They settled on the sea floor around the lens and on top of it.",
+      "matters": "Near a deposit, the bed is often thickest right above the sulfide and gets thinner away from it. So it can be followed toward ore. The limit: outcrops often let you map it for only a few hundred metres, and a bed far from any deposit is hard to tie to one.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "id": "host",
+      "name": "Host volcanic rocks",
+      "description": "Rhyolite and basalt lavas and breccias of the old sea floor, outside the alteration. In the block, felsic rocks lie over pillow basalt and massive basalt.",
+      "minerals": [],
+      "elements": [],
+      "looks": "Two kinds of lava. Felsic lava (rhyolite) is drawn pale and mafic lava (basalt) is drawn dark. Where both occur together, with little in between, geologists call the rocks bimodal.",
+      "formed": "Lava erupted on the sea floor while the volcanic arcs were splitting apart. Broken lava, flow contacts and faults left open paths that water could later use.",
+      "matters": "The mix of rocks in the whole belt affects the metals. Belts with mostly mafic lava tend to have copper-rich deposits. Belts with mostly felsic lava tend to have zinc, lead and copper. At Duck Pond and Lemarchant the ore is linked to rhyolite.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "id": "gossan",
+      "name": "Gossan",
+      "description": "The weathered top of the lens where it reaches the surface today. Sulfide is replaced by goethite, hematite and jarosite with quartz. Gold and lead can stay behind in it.",
+      "minerals": [
+        "goethite",
+        "hematite",
+        "jarosite",
+        "quartz"
+      ],
+      "elements": [
+        "Au",
+        "Pb"
+      ],
+      "looks": "Porous, spongy rock of iron oxides with quartz and clay. The holes are places where minerals were dissolved away.",
+      "formed": "Air and rainwater work down into the sulfide. The sulfide breaks down and makes the water acidic. Iron stays as oxides, and copper is carried down. The copper can settle again below as a richer layer of copper sulfides.",
+      "matters": "It shows that sulfide once reached this surface and may continue below. Gold and silver can be enriched in it. Copper may be low in the gossan itself, because it was washed down.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "item": "rock/felsic",
+      "note": "Rhyolite: a silica-rich lava. The layer holds solid flows and breccia, which is rock made of broken pieces.",
+      "looks": "Blocky flows and domes, some with thin flow bands, and beds of broken fragments. At Duck Pond the flows are cut by cooling cracks that split the rock into many-sided blocks.",
+      "formed": "The lava erupted under water. Its outer skin chilled fast, turned to glass and broke into fragments. Lava that kept moving also broke up its own crust.",
+      "matters": "The cracks and broken rock let fluid through. At Duck Pond, sulfide filled the cracks in the rhyolite and replaced the fragments. So broken rhyolite is a good place for ore to form.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "item": "rock/pillows",
+      "note": "Basalt lava that erupted under water and cooled as a pile of rounded lobes, called pillows.",
+      "looks": "Rounded shapes packed closely together, each with a thin rim of glass. Most pillows are some tens of centimetres across, and a few are several metres. In the block they are drawn far too big, so you can see them.",
+      "formed": "Lava flowed under water through tubes. The skin of each lobe chilled at once, while new lava inside made it swell. When the skin broke, a new pillow grew out of the gap.",
+      "matters": "Pillows tell you that the lava erupted under water. That can be the sea, but also a lake, or under ice. VMS deposits need the sea floor, so pillows are a first hint, not proof. You can see real ones in a road cut at Springdale: sheared, chlorite-altered pillow lava of the Lushs Bight Group. That lava typically looks like this, so it is not a sign of ore by itself.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "item": "rock/flows",
+      "note": "Solid basalt without pillows, cut by dykes. A dyke is a sheet of magma that cooled in a crack.",
+      "looks": "Even, dark rock with no pillow shapes.",
+      "formed": "Some lava spread out without making pillows. Dykes were the channels that carried magma up to the flows above.",
+      "matters": "Dykes often follow faults, and hot fluid can later use the same paths. At one deep drill site in the ocean crust, dykes that reacted with water at more than 400 degrees C have lost copper, zinc and sulfur. Such rock is thought to be a source of the metals in VMS deposits.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "/cover/mud",
+      "note": "The first cover in this block: a thin layer of fine, dark mud, with some chert.",
+      "looks": "Thin, dark beds. The mud is now graphitic argillite, a hard mudstone with graphite (a form of carbon) in it. At Lemarchant this layer is thin and often rich in pyrite. In places it is chert instead.",
+      "formed": "Mud settles on the sea floor in the breaks between eruptions. In most cases its carbon shows that the bottom water held little oxygen.",
+      "matters": "Mud covers the sulfide, but it can settle slowly. Dark mud is also a sign that the bottom water held little oxygen. Such water slows the rusting and gives more time for cover to arrive, but it does not stop the rusting. For a prospector there is a trap: graphite conducts electricity, so this layer can look like ore in an EM survey.",
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "item": "/cover/lava",
+      "note": "New lava that flowed over the mound. It is the main cover in this block.",
+      "looks": "At Lemarchant it is pillowed and massive basalt, with some chert between the flows. In the block the pillows are drawn far too big.",
+      "formed": "The volcanoes stayed active after the mound grew. New flows spread over the sea floor and buried it.",
+      "matters": "Without quick cover, seawater would probably destroy most of the sulfide. Lava on top shields it from the open sea. But timing matters: where eruptions come too often, lava buries the mound while it is still small and disturbs the flow of hot fluid. Cover also hides the ore, so a prospector may see only ordinary lava at the surface.",
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "item": "/cover/debris",
+      "note": "Ash and broken pieces of lava that came down a slope under water.",
+      "looks": "Beds of ash with pieces of broken rock in them. In the block the pieces are drawn far too big.",
+      "formed": "Explosive eruptions and collapsing volcano slopes make loose ash and rock. It mixes with water and rushes down the slope as one heavy flow. When the flow slows, it drops its load as a bed.",
+      "matters": "This is one of the fastest ways to bury a mound. On the scale of geological time it happens in an instant. The block shows it on top of the lava only to explain this kind of cover. It does not copy the order at one real deposit.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "floor",
+      "note": "The top of the lava pile, where the rock meets the sea.",
+      "formed": "Lava flows built it up, one on top of the other.",
+      "matters": "Hot fluid meets cold seawater here, and the metals drop out. Ore can also form just below the sea floor, where seawater fills the holes in broken rock. After burial, this old surface is the level where a geologist looks for more lenses.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "magma",
+      "name": "Magma chamber (heat source)",
+      "note": "Molten rock below the sea floor. It is the heat engine of the whole system.",
+      "looks": "In old rocks the magma has cooled to a body of intrusive rock, such as gabbro, diorite or tonalite. It is often shaped like a thick sheet. In the block it is drawn far too close to the sea floor.",
+      "formed": "Magma rose while the crust was pulled apart. Some intrusions reached to within 2 to 3 km of the sea floor.",
+      "matters": "It heats the seawater in the rock and keeps it moving. Hot rock without magma does not seem to be enough to make very hot vents. So a large intrusion of the right age below the lavas is a good sign for a prospector.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "growth-fault/fault",
+      "note": "A break in the rock. The rock on one side has moved past the other side.",
+      "looks": "A dashed black line on the faces of the block. The layers do not match up across it. In this block it cuts only the layers, not the ore.",
+      "formed": "Here it moves during mountain building, when the arcs collided. Other faults are older: they were active while the ore formed and gave hot fluid a path up.",
+      "matters": "Faults can move ore away from where it formed. At Duck Pond, a thrust fault is thought to have separated the ore from its feeder. At Boundary, newer data support the idea that a fault moved one of the ore zones away from the others.",
+      "sources": [
+        "piercey-hinchey2012",
+        "squires-moore2004",
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "convection",
+      "name": "Moving water (cold to hot)",
+      "note": "Seawater that goes down through the rock, heats up and rises again. Each dot is water on its way. Blue is cold and orange is hot.",
+      "formed": "Cold seawater sinks into cracks in the lava. Heat from the magma warms it. Hot water is lighter, so it rises again, mostly in a narrow zone.",
+      "matters": "This water carries the metals. In lab tests at 200 to 500 degrees C, seawater that reacts with basalt loses its magnesium and turns acidic. Then it can carry iron, copper, zinc and lead. In felsic settings, some metal may also come straight from the magma.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "smokers-early",
+      "note": "Chimneys on the sea floor where fluid at about 350 degrees C comes out. The black smoke is fine grains of metal sulfide.",
+      "looks": "Dark chimneys with a black plume above them. People first found such hot ones in 1979, on the East Pacific Rise.",
+      "formed": "Minerals settle where hot fluid meets cold seawater, and build a chimney. It grows, falls over and is partly replaced by new minerals. Then a new chimney grows on the debris. Over time this builds the mound.",
+      "matters": "They show how a VMS deposit starts, but most of them will not become one. Probably more than 95 percent of the metals in a rising plume drift away from the vent. The sulfide that does settle rusts in seawater unless it is covered quickly. Most mounds known on the mid-ocean ridges today are also too small or too poor to mine.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "white-smokers",
+      "note": "Chimneys where cooler fluid comes out. In this block the pale smoke stands for light-coloured minerals, such as barite and silica.",
+      "looks": "In this block: smaller, pale chimneys with a white plume. At the TAG mound in the Atlantic Ocean, white smokers stand apart from the main group of black smokers.",
+      "formed": "Barite, silica and sphalerite settle at up to about 250 degrees C. The hotter copper minerals need about 350 degrees C.",
+      "matters": "In this block they stand for the cooler parts of the mound. That fits the order you see in the lens: copper in the hot core, zinc and barite at the cooler edge.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "sea",
+      "note": "Cold seawater above the sea floor. In the block it is drawn far too shallow.",
+      "matters": "The sea has two jobs. It is the water that sinks, heats up and becomes the ore fluid. It is also the cold water that makes the metals drop out when the fluid comes back up.",
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "item": "ice-sheet",
+      "note": "Ice that covered Newfoundland in the last ice age. Most of it melted about 10,000 years ago. The last ice, on the Avalon Peninsula, went about 9,000 years ago.",
+      "formed": "Newfoundland had several small ice caps that joined up, not one large ice sheet.",
+      "matters": "Ice picked up pieces of ore and carried them away from the source. It left them as till: a mix of boulders, sand and clay. In central Newfoundland the trails of this debris are mostly under about 5 km long, and spread out. A prospector follows them back toward where the ice came from.",
+      "sources": [
+        "batterson-liverman2000"
+      ]
+    },
+    {
+      "item": "ddh-1",
+      "note": "A hole drilled to test the target. The bands along it are the zones it passes through.",
+      "looks": "From the top, this hole cuts the pale cap, the zinc-lead zone, the copper-rich core and then the stockwork below.",
+      "matters": "Surface signs only point to a target. Drilling shows what is there. Boundary West was found by drilling into a conductor from a ground EM survey. Duck Pond does not reach the surface at all, so only a drill could hit it.",
+      "sources": [
+        "squires-moore2004"
+      ]
+    }
+  ],
+  "minerals": [
+    {
+      "id": "pyrite",
+      "name": "Pyrite",
+      "formula": "FeS2",
+      "colour": "#c8b560",
+      "zones": [
+        "cucore",
+        "znpb",
+        "stockwork",
+        "chlorite",
+        "sericite",
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "chalcopyrite",
+      "name": "Chalcopyrite",
+      "formula": "CuFeS2",
+      "colour": "#c9a227",
+      "zones": [
+        "cucore",
+        "stockwork"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "sphalerite",
+      "name": "Sphalerite",
+      "formula": "(Zn,Fe)S",
+      "colour": "#5a3d26",
+      "zones": [
+        "znpb"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "galena",
+      "name": "Galena",
+      "formula": "PbS",
+      "colour": "#7c8087",
+      "zones": [
+        "znpb"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "pyrrhotite",
+      "name": "Pyrrhotite",
+      "formula": "Fe1-xS",
+      "colour": "#a8865a",
+      "zones": [
+        "cucore",
+        "stockwork"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "barite",
+      "name": "Barite",
+      "formula": "BaSO4",
+      "colour": "#e6e1d6",
+      "zones": [
+        "cap"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "quartz",
+      "name": "Quartz (and chert)",
+      "formula": "SiO2",
+      "colour": "#ece8df",
+      "zones": [
+        "cap",
+        "stockwork",
+        "chlorite",
+        "sericite",
+        "exhalite",
+        "gossan"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "chlorite",
+      "name": "Chlorite (clinochlore group)",
+      "formula": "(Mg,Fe)5Al(Si3Al)O10(OH)8",
+      "colour": "#3f5a3a",
+      "zones": [
+        "chlorite",
+        "stockwork"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "webmineral-clinochlore"
+      ]
+    },
+    {
+      "id": "sericite",
+      "name": "Sericite (fine white mica, near muscovite)",
+      "formula": "KAl2(Si3Al)O10(OH)2",
+      "colour": "#cfcbb0",
+      "zones": [
+        "sericite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "webmineral-muscovite",
+        "wikipedia-sericite"
+      ]
+    },
+    {
+      "id": "goethite",
+      "name": "Goethite",
+      "formula": "FeO(OH)",
+      "colour": "#8a5a2b",
+      "zones": [
+        "gossan"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "hematite",
+      "name": "Hematite",
+      "formula": "Fe2O3",
+      "colour": "#8e2f20",
+      "zones": [
+        "gossan",
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "id": "jarosite",
+      "name": "Jarosite",
+      "formula": "KFe3(SO4)2(OH)6",
+      "colour": "#c4a23a",
+      "zones": [
+        "gossan"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "symbol": "Cu",
+      "role": "ore",
+      "note": "Main metal of the core and the stockwork. The main metal of the mafic-hosted deposits.",
+      "zones": [
+        "cucore",
+        "stockwork"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "symbol": "Zn",
+      "role": "ore",
+      "note": "Main metal of the upper and outer part. Richest in the bimodal-felsic deposits. Sphalerite conducts poorly, so zinc-rich ore can give a weak EM response.",
+      "zones": [
+        "znpb"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "symbol": "Pb",
+      "role": "ore",
+      "note": "In galena with zinc. Rich in bimodal-felsic deposits such as Buchans, low in the mafic ones. Lead tends to stay behind in gossans.",
+      "zones": [
+        "znpb",
+        "gossan"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "symbol": "Ag",
+      "role": "by-product",
+      "note": "Recovered with zinc and lead. In tetrahedrite and other silver minerals.",
+      "zones": [
+        "znpb",
+        "cap"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "symbol": "Au",
+      "role": "by-product",
+      "note": "Buchans produced about 713,000 ounces of gold. The Rambler camp (Ming 1806 zone) is gold-rich. Gold can be enriched in gossans.",
+      "zones": [
+        "znpb",
+        "cucore",
+        "gossan"
+      ],
+      "sources": [
+        "piercey2007",
+        "piercey-hinchey2012",
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "symbol": "Ba",
+      "role": "pathfinder",
+      "note": "Barite in the cap and in exhalites. A higher Ba/Sr ratio in wall rocks points toward ore.",
+      "zones": [
+        "cap",
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "symbol": "As",
+      "role": "pathfinder",
+      "note": "Enriched in exhalites close to ore and in till down-ice of deposits.",
+      "zones": [
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "mcclenaghan2013"
+      ]
+    },
+    {
+      "symbol": "Sb",
+      "role": "pathfinder",
+      "note": "Rises in wall rocks toward ore and is a till pathfinder.",
+      "zones": [
+        "exhalite",
+        "sericite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "mcclenaghan2013"
+      ]
+    },
+    {
+      "symbol": "Tl",
+      "role": "pathfinder",
+      "note": "Rises in altered wall rocks toward ore and in nearby exhalites.",
+      "zones": [
+        "sericite",
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "mcclenaghan2013"
+      ]
+    },
+    {
+      "symbol": "Hg",
+      "role": "pathfinder",
+      "note": "Used as a guide to VMS deposits in rocks and in till.",
+      "zones": [
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "mcclenaghan2013"
+      ]
+    },
+    {
+      "symbol": "Na",
+      "role": "alteration",
+      "note": "Lost from the footwall where the hot fluid passed. Sodium loss by itself can guide a search toward ore.",
+      "zones": [
+        "chlorite",
+        "sericite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "symbol": "K",
+      "role": "alteration",
+      "note": "Gained where sericite forms. Part of the Ishikawa alteration index, 100(K2O+MgO)/(K2O+MgO+Na2O+CaO).",
+      "zones": [
+        "sericite"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    },
+    {
+      "symbol": "Mg",
+      "role": "alteration",
+      "note": "Gained where chlorite forms, with iron. Part of the alteration index and of the chlorite-carbonate-pyrite index (CCPI).",
+      "zones": [
+        "chlorite"
+      ],
+      "sources": [
+        "shanks-thurston2012"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "sg-gossan",
+      "name": "Gossan",
+      "whatYouSee": "A rusty red, brown and yellow crust or rubble of iron oxides on the ground or a cliff. It is often spongy, with holes where sulfide grains used to be.",
+      "howFound": "Walking and mapping. Gossans are often the first thing that draws a prospector. At Little Bay, gossanous rock lies beside the chlorite schist zone that hosts the ore.",
+      "why": "Sulfide that reaches the surface reacts with air and rain. Pyrite and the other sulfides break down to goethite, hematite and jarosite. The rusty cap sits right over the lens that formed on the sea floor.",
+      "matters": "It is the top of the sulfide itself, changed by weathering. Gold and silver can be enriched in it. It does not tell how large the lens is, and its copper may have been washed down.",
+      "madeAtStage": "s13",
+      "zones": [
+        "gossan",
+        "cap",
+        "znpb",
+        "cucore"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "sg-boulders",
+      "name": "Mineralised boulders (float)",
+      "whatYouSee": "Loose boulders of massive sulfide, or of green chlorite rock with copper stringers, lying on the ground or in the till away from any outcrop.",
+      "howFound": "Prospecting and boulder tracing, then walking up-ice to the source. Float can also come from other sulphide beds. At Tally Pond, massive sulphide float probably came from a sulphide debris-flow bed in the shale above Duck Pond (the Serendipity horizon). It encouraged Noranda to keep exploring until it found the blind Duck Pond lens, which lies at least 200 m below surface.",
+      "why": "Where a lens or its feeder reaches the surface, ice breaks off pieces and carries them down-ice. Boulders thin out with distance from the source.",
+      "matters": "A boulder can show what kind of ore may be near before anyone has seen the bedrock. It lies away from its source, so the ice direction is needed to find the way back. It may also come from another sulfide bed, not from the main lens.",
+      "madeAtStage": "s11",
+      "zones": [
+        "cucore",
+        "znpb",
+        "chlorite"
+      ],
+      "sources": [
+        "squires-moore2004",
+        "batterson-liverman2000",
+        "mcclenaghan2013"
+      ]
+    },
+    {
+      "id": "sg-till",
+      "name": "Till anomaly fan",
+      "whatYouSee": "Nothing to the eye. Lab results of till samples show more Cu, Zn, Pb and pathfinder elements in a fan down-ice of the source.",
+      "howFound": "Till sampling (the fine fraction, under 0.063 mm) and lab analysis, read together with ice-flow directions from striations.",
+      "why": "Ice ground sulfide minerals into fine particles and spread them down-ice. In Newfoundland such trains are usually only a few kilometres long and diffuse.",
+      "matters": "It works where the rock is hidden under till. It gives a direction and an area, and geophysics can then look for the exact spot.",
+      "madeAtStage": "s11",
+      "shownAtStage": "s12",
+      "zones": [
+        "cucore",
+        "znpb"
+      ],
+      "sources": [
+        "mcclenaghan2013",
+        "batterson-liverman2000",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "sg-alteration",
+      "name": "Alteration in outcrop",
+      "whatYouSee": "Soft, green, chlorite-rich rock or pale, silky, sericite-rich schist with pyrite, in place of normal lava. Lab tests show sodium loss and high alteration indices.",
+      "howFound": "Mapping, and rock geochemistry. The Ishikawa alteration index and the chlorite-carbonate-pyrite index (CCPI) rise toward the upflow zone.",
+      "why": "This is the alteration pipe that formed under the mound, now cut by erosion. It is wider than the ore, so it is easier to find.",
+      "matters": "It is a much larger target than the ore. Where it gets stronger, the old path of the hot fluid is closer. It does not prove that there is ore.",
+      "madeAtStage": "s7",
+      "shownAtStage": "s13",
+      "zones": [
+        "chlorite",
+        "sericite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "sg-exhalite",
+      "name": "Exhalite marker horizon",
+      "whatYouSee": "A thin bed of chert, jasper or iron formation, often rusty, lying along the layering of the volcanic rocks.",
+      "howFound": "Mapping and following the bed along strike, then sampling it. Near ore it carries more Cu, Zn, Pb and pathfinder elements.",
+      "why": "It settled from the vent plume on the sea floor at the time the lens formed. So it marks the level where ore can be found, even far from the deposit.",
+      "matters": "It often lies at or just above the level of the ore, so it is a guide to where to look along the layers. It is often hard to follow, and a distant bed is hard to tie to one deposit.",
+      "madeAtStage": "s7",
+      "shownAtStage": "s13",
+      "zones": [
+        "exhalite"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "piercey2007"
+      ]
+    },
+    {
+      "id": "sg-em",
+      "name": "EM conductor",
+      "whatYouSee": "A strong response in an electromagnetic (EM) survey, from the air or on the ground, over the sulfide.",
+      "howFound": "Airborne and ground EM surveys. Noranda found the Boundary West showing by drilling a ground EM conductor. Graphitic shale also conducts, so not every conductor is ore.",
+      "why": "Massive pyrite, pyrrhotite and chalcopyrite touch each other and conduct electricity far better than the host rocks. The lens that formed on the sea floor is a conductor.",
+      "matters": "It finds conductors that can not be seen at the surface. It can not tell ore from graphite, or from pyrite with no value. Ore rich in zinc can give a weak answer. That is why a gravity survey often follows.",
+      "madeAtStage": "s5",
+      "shownAtStage": "s14",
+      "zones": [
+        "cucore",
+        "znpb"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    },
+    {
+      "id": "sg-gravity",
+      "name": "Gravity high",
+      "whatYouSee": "A small rise in the measured pull of gravity over the deposit.",
+      "howFound": "Ground gravity surveys, often over a conductor to check it. At Boundary, gravity data and drilling suggest that one zone is not continuous.",
+      "why": "Sulfide minerals are dense (about 4 to 7.5 g/cm3) and the host rocks are much lighter. The extra mass of the lens that formed on the sea floor pulls a little harder.",
+      "matters": "It tests an EM conductor. Graphite is light and massive sulfide is heavy, so a gravity high makes massive sulfide more likely. It also helps to estimate the tonnage. It does not show if the sulfide is worth mining. Only drilling and lab tests do that.",
+      "madeAtStage": "s5",
+      "shownAtStage": "s15",
+      "zones": [
+        "cucore",
+        "znpb",
+        "cap"
+      ],
+      "sources": [
+        "shanks-thurston2012",
+        "squires-moore2004"
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "t-cu",
+      "name": "Mafic and bimodal-mafic: copper-rich",
+      "colour": "#c4631d",
+      "description": "Hosted by ophiolitic pillow basalt (Cyprus type: Tilt Cove, Betts Cove, Little Bay, Little Deer, York Harbour) or by belts dominated by mafic lavas (bimodal-mafic: Rambler-Ming, where the ore sits in rhyolite). Copper-rich with some zinc, little lead. Some, such as the Rambler camp, are rich in gold. Piercey (2007) keeps the two groups apart; they are joined here to keep the map simple.",
+      "sources": [
+        "piercey2007",
+        "piercey-hinchey2012"
+      ]
+    },
+    {
+      "id": "t-felsic",
+      "name": "Bimodal-felsic: zinc-lead-copper-silver-gold",
+      "colour": "#3d5bb8",
+      "description": "Hosted by belts of rhyolite and basalt where rhyolite dominates (Kuroko type). Polymetallic Zn-Pb-Cu with silver, gold and barite. Buchans, Duck Pond, Boundary and Lemarchant are examples. These deposits have the highest base metal grades in Newfoundland, partly because of Buchans, which is among the highest-grade VMS deposits in the world.",
+      "sources": [
+        "piercey2007",
+        "piercey-hinchey2012"
+      ]
+    }
+  ],
+  "map": {
+    "extent": [
+      -59.6,
+      46.5,
+      -52.5,
+      51.8
+    ],
+    "coastline": "newfoundland"
+  },
+  "occurrences": [
+    {
+      "name": "Buchans (Lucky Strike)",
+      "type": "t-felsic",
+      "metals": [
+        "Zn",
+        "Pb",
+        "Cu",
+        "Ag",
+        "Au",
+        "Ba"
+      ],
+      "status": "past-producer",
+      "lat": 48.824,
+      "lon": -56.866,
+      "note": "High-grade ore, part of it moved as debris flows on the old sea floor. The largest gold producer among Newfoundland VMS deposits (about 713,000 oz).",
+      "sources": [
+        "piercey2007",
+        "mods"
+      ]
+    },
+    {
+      "name": "Duck Pond",
+      "type": "t-felsic",
+      "metals": [
+        "Cu",
+        "Zn",
+        "Pb",
+        "Ag",
+        "Au"
+      ],
+      "status": "past-producer",
+      "lat": 48.634,
+      "lon": -56.488,
+      "note": "Blind lens 200 to 450 m deep, so it has no outcrop. Sulphide float from a debris-flow bed above it encouraged the search that found it. Zoned from pyrite at the rim to Zn, then Cu in the centre.",
+      "sources": [
+        "squires-moore2004",
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Boundary",
+      "type": "t-felsic",
+      "metals": [
+        "Cu",
+        "Zn",
+        "Pb",
+        "Ag",
+        "Au"
+      ],
+      "status": "past-producer",
+      "lat": 48.656,
+      "lon": -56.446,
+      "note": "Shallow lenses formed by replacement below the sea floor. Chlorite near the ore grades out to sericite and quartz.",
+      "sources": [
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Lemarchant",
+      "type": "t-felsic",
+      "metals": [
+        "Zn",
+        "Pb",
+        "Cu",
+        "Ag",
+        "Au",
+        "Ba"
+      ],
+      "status": "deposit",
+      "lat": 48.526,
+      "lon": -56.717,
+      "note": "Zn-Pb-rich sulphide with barite, formed on the sea floor. A Kuroko-type example under basalt.",
+      "sources": [
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Gullbridge",
+      "type": "t-felsic",
+      "metals": [
+        "Cu",
+        "Zn",
+        "Pb"
+      ],
+      "status": "past-producer",
+      "lat": 49.198,
+      "lon": -56.155,
+      "note": "Copper stockwork in the Roberts Arm Group, a belt classed as bimodal-felsic. Shows that a felsic-belt deposit can still be copper-rich.",
+      "sources": [
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Rambler-Ming (Ming mine)",
+      "type": "t-cu",
+      "metals": [
+        "Cu",
+        "Au",
+        "Ag",
+        "Zn"
+      ],
+      "status": "past-producer",
+      "lat": 49.915,
+      "lon": -56.087,
+      "note": "Bimodal-mafic, hosted by rhyolite. Gold-rich 1806 zone; copper stringer ore in a chlorite pipe in the footwall.",
+      "sources": [
+        "piercey-hinchey2012",
+        "piercey2007",
+        "mods"
+      ]
+    },
+    {
+      "name": "Tilt Cove",
+      "type": "t-cu",
+      "metals": [
+        "Cu",
+        "Au"
+      ],
+      "status": "past-producer",
+      "lat": 49.882,
+      "lon": -55.628,
+      "note": "Copper mine in the Betts Cove ophiolite, worked from 1864.",
+      "sources": [
+        "batterson-liverman2000",
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Betts Cove",
+      "type": "t-cu",
+      "metals": [
+        "Cu"
+      ],
+      "status": "past-producer",
+      "lat": 49.812,
+      "lon": -55.806,
+      "note": "Copper mine (1874 to 1886) in the Betts Cove ophiolite.",
+      "sources": [
+        "batterson-liverman2000",
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Little Bay",
+      "type": "t-cu",
+      "metals": [
+        "Cu",
+        "Au"
+      ],
+      "status": "past-producer",
+      "lat": 49.596,
+      "lon": -55.945,
+      "note": "About 3 Mt of 0.8 to 2% Cu from lenses, pods and veins in a chlorite schist zone in Lushs Bight pillow lavas.",
+      "sources": [
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "Little Deer",
+      "type": "t-cu",
+      "metals": [
+        "Cu",
+        "Zn",
+        "Co"
+      ],
+      "status": "past-producer",
+      "lat": 49.589,
+      "lon": -56.019,
+      "note": "Type locality for stringer-style Cyprus-type ore: chalcopyrite and pyrrhotite in basalt with a chlorite envelope.",
+      "sources": [
+        "piercey-hinchey2012",
+        "mods"
+      ]
+    },
+    {
+      "name": "York Harbour",
+      "type": "t-cu",
+      "metals": [
+        "Cu",
+        "Zn"
+      ],
+      "status": "past-producer",
+      "lat": 49.049,
+      "lon": -58.309,
+      "note": "Copper-rich deposit in the Bay of Islands ophiolite, pushed onto the Humber Zone.",
+      "sources": [
+        "piercey-hinchey2012",
+        "piercey2007",
+        "mods"
+      ]
+    }
+  ],
+  "limits": [
+    "Scale: one block unit is about 100 m. The ore lens, stockwork and alteration pipe are drawn at roughly real proportions, but the lens is about twice as thick as it should be (vertical exaggeration about 2x) so its zones can be seen.",
+    "The sea is drawn far too shallow and the magma chamber far too close. In reality the magma sits much deeper below the sea floor.",
+    "This is a composite. No single Newfoundland deposit looks exactly like this. It mixes features of bimodal-felsic deposits (Duck Pond, Boundary, Lemarchant, Buchans) and copper-rich mafic deposits (Little Deer, Ming footwall).",
+    "The block shows a success story: a mound that was buried in time. Many vent systems rust away on the sea floor or stay too small, and the timeline does not show those. Much old ocean floor has also sunk back into the Earth. Even Duck Pond was partly exposed and eroded on the sea floor: mud beds above it hold broken pieces of its ore.",
+    "The three layers of cover are an example. The mud and the lava follow the order at Lemarchant, but there the thin sulfide lies inside the mud layer, not under it. The ash and debris on top are added to show another way a mound gets buried. Real deposits can have only one of them, or another order.",
+    "Many Newfoundland lenses formed mostly by replacement below the sea floor (Duck Pond, Boundary), and Buchans ore was partly moved as debris flows. The block shows the simpler mound on the sea floor.",
+    "Timing is squeezed. A lens may take thousands of years to grow. The first cover had to come quickly, but the sources give no number of years. Mountain building and erosion took tens to hundreds of millions of years. Most of the last ice melted about 10,000 years ago. The timeline gives each step similar time.",
+    "The mound is drawn with its zones from the start. In reality the copper core and the zinc-lead margin develop as the mound grows and is refined.",
+    "Mountain building is shown as one tilt, a gentle fold and one fault. The fault offsets only the layers on the block faces, not the ore body. Real Newfoundland deposits are thrust, sheared, stretched and metamorphosed, and the tilt may be much steeper.",
+    "The exhalite is drawn as two thin beds, north and east of the mound. In nature it can surround the mound on all sides and lie on its top.",
+    "Fluid paths are drawn only near the front face. Real convection cells are three-dimensional and much larger than the block.",
+    "The till anomaly is drawn as one smooth patch down-ice, and the boulder train as one straight fan. Newfoundland had several small ice caps, so real trains are often short, diffuse and irregular.",
+    "The gossan is drawn large and bright so it is easy to see.",
+    "The five steps are one example of a search. Real searches skip steps and go back. Airborne EM can also come first. Magnetic surveys are common too, and this page leaves them out. Many targets turn out to hold no ore, and the block does not show those.",
+    "Survey maps and curves (till, EM, gravity) are simple sketches, not measured values. Do not compare the heights of their peaks. A real EM curve can have another shape. The wire loop, the rings and the arrow explain the method. Real instruments look different."
+  ],
+  "sources": [
+    {
+      "id": "piercey2007",
+      "cite": "Piercey, S.J. (2007). Volcanogenic massive sulphide (VMS) deposits of the Newfoundland Appalachians: an overview of their setting, classification, grade-tonnage data and unresolved questions. Current Research, Newfoundland and Labrador Department of Natural Resources, Geological Survey, Report 07-1, p. 169-178.",
+      "short": "Piercey 2007",
+      "url": "https://www.gov.nl.ca/iet/files/mines-geoscience-publications-currentresearch-2007-piercey.pdf",
+      "checked": true
+    },
+    {
+      "id": "piercey-hinchey2012",
+      "cite": "Piercey, S.J. and Hinchey, J. (2012). Volcanogenic massive sulphide (VMS) deposits of the Central Mobile Belt, Newfoundland. GAC-MAC Joint Annual Meeting, Field Trip Guidebook B4. Newfoundland and Labrador Department of Natural Resources, Geological Survey, Open File NFLD/3173.",
+      "short": "Piercey and Hinchey 2012",
+      "url": "https://www.gov.nl.ca/iet/files/mines-geoscience-publications-openfiles-gac-mac-fieldtrips2012-b4-ofnfld-3173.pdf",
+      "checked": true
+    },
+    {
+      "id": "squires-moore2004",
+      "cite": "Squires, G.C. and Moore, P.J. (2004). Volcanogenic massive sulphide environments of the Tally Pond volcanics and adjacent area: geological, lithogeochemical and geochronological results. Current Research, Newfoundland Department of Mines and Energy, Geological Survey, Report 04-1, p. 63-91.",
+      "short": "Squires and Moore 2004",
+      "url": "https://www.gov.nl.ca/iet/files/mines-geoscience-publications-currentresearch-2004-squires.pdf",
+      "checked": true
+    },
+    {
+      "id": "shanks-thurston2012",
+      "cite": "Shanks, W.C. Pat, III and Thurston, R. (eds.) (2012). Volcanogenic massive sulfide occurrence model. U.S. Geological Survey Scientific Investigations Report 2010-5070-C, 345 p.",
+      "short": "Shanks and Thurston 2012",
+      "url": "https://pubs.usgs.gov/sir/2010/5070/c/SIR10-5070-C.pdf",
+      "checked": true
+    },
+    {
+      "id": "mcclenaghan2013",
+      "cite": "McClenaghan, M.B. (2013). Volcanogenic massive sulphide exploration in glaciated terrain using till geochemistry and indicator minerals. In Paulen, R.C. and McClenaghan, M.B. (eds.), New frontiers for exploration in glaciated terrain. Geological Survey of Canada, Open File 7374, p. 53-64.",
+      "short": "McClenaghan 2013",
+      "url": "https://publications.gc.ca/collections/collection_2017/rncan-nrcan/M183-2/M183-2-7374-eng.pdf",
+      "checked": true
+    },
+    {
+      "id": "batterson-liverman2000",
+      "cite": "Batterson, M. and Liverman, D. (2000). Contrasting styles of glacial dispersal in Newfoundland and Labrador: methods and case studies. Current Research, Newfoundland Department of Mines and Energy, Geological Survey, Report 2000-1, p. 1-31.",
+      "short": "Batterson and Liverman 2000",
+      "url": "https://www.gov.nl.ca/iet/files/mines-geoscience-publications-currentresearch-2000-batterson-liverman.pdf",
+      "checked": true
+    },
+    {
+      "id": "mods",
+      "cite": "Geological Survey of Newfoundland and Labrador. Mineral Occurrence Data System (MODS), records read through the GeoAtlas map service (layer Mineral Occurrences (MODS)): 012A/15/Zn 001, 012A/09/Zn 010, 012A/09/Zn 011, 012A/10/Zn 012, 012H/01/Cu 007, 012H/16/Cu 010, 002E/13/Cu 001, 002E/13/Cu 002, 002E/12/Cu 030, 012H/09/Cu 002, 012G/01/Cu 002. Accessed 2026-12-11.",
+      "short": "GSNL MODS",
+      "url": "https://dnrmaps.gov.nl.ca/arcgis/rest/services/GeoAtlas/Map_Layers/MapServer/3",
+      "checked": true
+    },
+    {
+      "id": "webmineral-clinochlore",
+      "cite": "Webmineral. Clinochlore mineral data (formula and colour).",
+      "short": "Webmineral: clinochlore",
+      "url": "https://www.webmineral.com/data/Clinochlore.shtml",
+      "checked": true
+    },
+    {
+      "id": "webmineral-muscovite",
+      "cite": "Webmineral. Muscovite mineral data (formula and colour).",
+      "short": "Webmineral: muscovite",
+      "url": "https://www.webmineral.com/data/Muscovite.shtml",
+      "checked": true
+    },
+    {
+      "id": "wikipedia-sericite",
+      "cite": "Wikipedia. Sericite (definition as fine-grained white mica formed by hydrothermal alteration of feldspar).",
+      "short": "Wikipedia: sericite",
+      "url": "https://en.wikipedia.org/wiki/Sericite",
+      "checked": true
+    }
+  ]
+}

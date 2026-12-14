@@ -1,0 +1,25 @@
+# The TypeScript source and other working files are not part of this repo.
+*.ts
+*.tsx
+tsconfig*.json
+*.config.*
+package.json
+package-lock.json
+/engine/
+/scripts/
+/schema/
+/tests/
+/docs/
+/dist/
+/public/
+node_modules/
+
+# Made by the tool
+/*.html
+!/vms-newfoundland.html
+*-shots/
+/data/raw/
+
+.env*
+*.log
+.DS_Store
